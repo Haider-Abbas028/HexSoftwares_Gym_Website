@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background: #111;
+    color: #fff;
+    line-height: 1.6;
+}
+header {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    padding: 3rem 1rem;
+    text-align: center;
+}
+header h1 {
+    font-size: 3rem;
+}
+section {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #1a1a1a;
+    border-radius: 10px;
+}
+section h2 {
+    color: #e74c3c;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+}
+.facility {
+    background: #2a2a2a;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1.1rem;
+}
+ul {
+    list-style: none;
+}
+ul li {
+    background: #2a2a2a;
+    padding: 0.7rem 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 5px;
+}
+.plans {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+.plan {
+    background: #2a2a2a;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+}
+.plan h3 {
+    color: #e74c3c;
+    font-size: 1.5rem;
+}
+.plan p {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+.plan ul {
+    text-align: left;
+    margin: 1rem 0;
+}
+.plan button {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.plan button:hover {
+    background: #c0392b;
+    transform: scale(1.05);
+}
+.premium {
+    border: 2px solid #f1c40f;
+}
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #000;
+    color: #888;
+    margin-top: 2rem;
+}
